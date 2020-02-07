@@ -7,8 +7,8 @@
 	Once the main page is completed, we as a team will discuss adding additional features to the website. This will be largely dependent on how much time it takes to complete the main functionality of the site. If time permits, we could possibly include separate tabs for calculators that show the user things such as their body mass index or body fat percentage. This would centralize the tools the user might want to use, preventing them from leaving our web page. Another option would be to include functionality that provides the user with a full nutrition plan, or simply nutrition suggestions. This would most likely use the same inputs from the main page, and therefore would probably end up integrated into the main page.
 	We want to build this website to give individuals who want to get in shape a place to start. Personal trainers can be expensive, and many online resources are not free. Our software should be able to help newcomers and experienced gym goers alike by giving them access to a free, personalized fitness plan.
 
-**Technologies**: languages, development tools, testing
-tools, system/hardware support
+**Technologies**: 
+        We decided to use the C# language to develop this site using one of the website options. We will most likely either use ASP.NET or the MVC. Our IDE will be Visual Studio because of its intuitiveness as well as the Git integration it offers us. The challenging part will probably be figuring out how to manipulate the data the user provides the site with. However, with some research into the field, it should not be a troubling obstacle. We will also be able to use plugins such as Bootstrap and jQuery to help organize and make the page look pretty
 
 **Feasibility**: 
 
