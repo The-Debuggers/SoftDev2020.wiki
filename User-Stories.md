@@ -1,10 +1,10 @@
 User Stories and Prioritization
 ===============================
 1:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: <User Data Input>
+Priority: <1>
+Units (Story Points): <1>
+<One of the most important features of the program will be to include the ability to input personal height/weight ect. >
 2:
 Title: <UserStory Name>
 Priority: <Number>
