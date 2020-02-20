@@ -2,27 +2,33 @@ User Stories and Prioritization
 ===============================
 1:
 Title: User Data Input
-Priority: <1>
+Priority: 3
+
 Units (Story Points): <1>
 One of the most important features of the program will be to include the ability to input personal height/weight ect.
 2:
-Title: <UserStory Name>
-Priority: <Number>
+Title: Output generation
+Priority: 3
 Units (Story Points): <Number>
 <UserStory Text>
 3:
-Title: <UserStory Name>
-Priority: <Number>
+Title: Workout algorithm
+Priority: 1
 Units (Story Points): <Number>
 <UserStory Text>
 4:
-Title: <UserStory Name>
-Priority: <Number>
+Title: Database for workouts
+Priority: 2
 Units (Story Points): <Number>
 <UserStory Text>
 5:
-Title: <UserStory Name>
-Priority: <Number>
+Title: User accounts
+Priority: 5
+Units (Story Points): <Number>
+<UserStory Text>
+6:
+Title: Descriptors of product
+Priority: 6
 Units (Story Points): <Number>
 <UserStory Text>
 Iterations
