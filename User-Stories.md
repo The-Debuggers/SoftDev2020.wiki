@@ -1,7 +1,3 @@
-REPLACE "<text>" WITH YOUR ANSWERS AND ADD TEXT FOR "...".
-Your stories should be sorted by their priority. For
-example, all priority 1 stories need to be ranked top. The
-order does not matter within the same priority.
 User Stories and Prioritization
 ===============================
 1:
