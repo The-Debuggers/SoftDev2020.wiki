@@ -1,4 +1,4 @@
-## 2/18/2020
+### 2/18/2020
 Discussed user stories, and decided to treat the "user stories" as a set of reviews.
 
 ### 2/25/2020
