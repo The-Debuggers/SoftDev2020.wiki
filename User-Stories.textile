@@ -1,74 +1,64 @@
 User Stories and Prioritization
 ===============================
-1:
-Title: User Data Input
-Priority: 3
 
-Units (Story Points): <1>
-One of the most important features of the program will be to include the ability to input personal height/weight ect.
-2:
-Title: Output generation
-Priority: 3
-Units (Story Points): <Number>
-<UserStory Text>
-3:
-Title: Workout algorithm
-Priority: 1
-Units (Story Points): <Number>
-<UserStory Text>
-4:
-Title: Database for workouts
-Priority: 2
-Units (Story Points): <Number>
-<UserStory Text>
-5:
-Title: User accounts
-Priority: 5
-Units (Story Points): <Number>
-<UserStory Text>
-6:
-Title: Descriptors of product
-Priority: 6
-Units (Story Points): <Number>
-<UserStory Text>
-Iterations
-==========
-Hours per Unit: <Hours per Unit>
-Hours per Week: <Hours per Week (choose a number between 20-40)>
-* Iteration 1:
-** Week 1:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
-** Week 2:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
-* Iteration 2:
-** Week 3:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
-** Week 4:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
-...
-<User Story Name (User Story Number)>
-...
-* Iteration N (if needed):
-...
-Breaking the Most Complex User Story into at Least 3 Tasks
-==========================================================
-<User Story Name (User Story Number)>
-Task A: <title>
-<details>
-Task B: <title>
-<details>
-Task C: <title>
-<details>
-...
-Task X: <title>
-<details>
+*1*: 
+*Title*: Goal Input
+*Priority*: 1
+*Units*: 3
+As a user, I want to have the option to input my goals so that I enjoy doing my fitness program.
+*Tasks*:
+
+
+*2*: 
+*Title*: User Information Input
+*Priority*: 1
+*Units*: 
+As a user, I want the option to input my body metrics so that I can do a workout that fits my ability.
+*Tasks*:
+
+
+*3*: 
+*Title*: Individualized Fitness Plan Generation
+*Priority*: 1
+*Units*: 40
+As a user, I want a fitness plan that is individualized based on my goals and body composition.
+*Tasks*:
+
+*4*: 
+*Title*: Fitness Plan Display
+*Priority*: 1
+*Units*: 5
+As a user, I want my fitness plan to be displayed to me in an easy to read/understand format.
+*Tasks*:
+
+
+*5*: Fitness Plan Download
+*Title*: 
+*Priority*: 2
+*Units*: 3
+As a user, I want to be able to download my fitness plan.
+*Tasks*:
+
+
+*6*: 
+*Title*: User Login
+*Priority*: 2
+*Units*: 5
+As a user, I want to be able to login and have my fitness plan saved.
+*Tasks*:
+
+
+*7*: 
+*Title*: Create Multiple Plans
+*Priority*: 3
+*Units*: 3
+As a user, I want to be able to create a new fitness plan whenever I want.
+*Tasks*:
+
+
+*8*: 
+*Title*: Instruction Display
+*Priority*: 3
+*Units*: 1
+As a user, I want to be able to read instructions on how to use the software.
+*Tasks*:
