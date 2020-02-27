@@ -3,3 +3,6 @@ Discussed user stories, and decided to treat the "user stories" as a set of revi
 
 ### 2/25/2020
 User stories clarity and assignment. Began discussing the code design strategy. Assigned tasks (Mitchell + Jacob will work on User Stories and Zach + Conner will begin work on Code Design Strategy).
+
+### 2/27/2020
+Discussed how to implement Code Design Strategy, and what the best idea would be for that.
