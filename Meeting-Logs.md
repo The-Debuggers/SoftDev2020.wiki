@@ -6,3 +6,6 @@ User stories clarity and assignment. Began discussing the code design strategy. 
 
 ### 2/27/2020
 Discussed how to implement Code Design Strategy, and what the best idea would be for that. We will most likely be using Draw.io. 
+
+### 3/3/2020
+Planned on initial steps for programming. Front end team will begin putting together the initial forms. Whilst the backend team will begin on the algorithms
