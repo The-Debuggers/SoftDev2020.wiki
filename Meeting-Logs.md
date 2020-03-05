@@ -11,4 +11,4 @@ Discussed how to implement Code Design Strategy, and what the best idea would be
 Planned on initial steps for programming. Front end team will begin putting together the initial forms. Whilst the backend team will begin on the algorithms
 
 ### 3/5/2020
-Discussed what the probable style and layout of the program will be. Went over user diagrams in Draw.io.
+Discussed what the probable style and layout of the front end of the program will be. Went over user diagrams in Draw.io.
