@@ -12,3 +12,13 @@ Planned on initial steps for programming. Front end team will begin putting toge
 
 ### 3/5/2020
 Discussed what the probable style and layout of the front end of the program will be. Went over user diagrams in Draw.io.
+
+### 3/26/2020
+Discussed updated syllabus with Dr. Han
+- Zach - cookies
+- Mitchell - Algorithm
+- Jake - Design
+- Conner - Form
+
+### 4/2/2020
+Checkpoint with Dr. Han. Verifying we have open communication together
