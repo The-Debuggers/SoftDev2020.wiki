@@ -22,3 +22,6 @@ Discussed updated syllabus with Dr. Han
 
 ### 4/2/2020
 Checkpoint with Dr. Han. Verifying we have open communication together
+
+### 4/9/2020
+Dr. Han wants to see more commits; even if it's in smaller loads.
